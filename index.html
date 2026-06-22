@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador da Copa do Mundo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #11141a;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #5c061e 0%, #800a2a 100%);
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 4px solid #d4af37;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #ffffff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            color: #d4af37;
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .introducao {
+            text-align: center;
+            margin-bottom: 50px;
+            background-color: #1a1f29;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #2d3545;
+        }
+
+        .introducao h2 {
+            color: #d4af37;
+            margin-bottom: 15px;
+        }
+
+        .grid-grupos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card-grupo {
+            background-color: #1a1f29;
+            border: 1px solid #2d3545;
+            border-radius: 10px;
+            padding: 20px;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .card-grupo:hover {
+            transform: translateY(-5px);
+            border-color: #d4af37;
+        }
+
+        .card-grupo h3 {
+            color: #d4af37;
+            text-align: center;
+            border-bottom: 2px solid #5c061e;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+
+        .card-grupo ul {
+            list-style: none;
+        }
+
+        .card-grupo li {
+            padding: 10px 0;
+            border-bottom: 1px solid #2d3545;
+            display: flex;
+            justify-content: space-between;
+            font-weight: 500;
+        }
+
+        .card-grupo li:last-child {
+            border-bottom: none;
+        }
+
+        .peso-time {
+            color: #8892b0;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 60px;
+            background-color: #0d1015;
+            border-top: 1px solid #2d3545;
+            color: #8892b0;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #d4af37;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🏆 Simulador da Copa do Mundo</h1>
+        <p>Acompanhe os grupos e as probabilidades de cada seleção</p>
+    </header>
+
+    <main>
+        <section class="introducao">
+            <h2>Algoritmo de Simulação de Partidas</h2>
+            <p>Este projeto utiliza inteligência de dados baseada no ranking e força técnica histórica das seleções para simular resultados realistas da fase de grupos até a grande final.</p>
+        </section>
+
+        <section>
+            <h2 style="text-align: center; margin-bottom: 10px;">Grupos do Torneio</h2>
+            <p style="text-align: center; color: #8892b0; margin-bottom: 30px;">Configuração baseada nas chaves do script Python original.</p>
+            
+            <div class="grid-grupos">
+                <!-- Grupo A -->
+                <div class="card-grupo">
+                    <h3>Grupo A</h3>
+                    <ul>
+                        <li>Brasil <span class="peso-time">Força: 92</span></li>
+                        <li>Alemanha <span class="peso-time">Força: 88</span></li>
+                        <li>Itália <span class="peso-time">Força: 85</span></li>
+                        <li>Marrocos <span class="peso-time">Força: 82</span></li>
+                    </ul>
+                </div>
+
+                <!-- Grupo B -->
+                <div class="card-grupo">
+                    <h3>Grupo B</h3>
+                    <ul>
+                        <li>França <span class="peso-time">Força: 91</span></li>
+                        <li>Inglaterra <span class="peso-time">Força: 88</span></li>
+                        <li>Uruguai <span class="peso-time">Força: 84</span></li>
+                        <li>Japão <span class="peso-time">Força: 80</span></li>
+                    </ul>
+                </div>
+
+                <!-- Grupo C -->
+                <div class="card-grupo">
+                    <h3>Grupo C</h3>
+                    <ul>
+                        <li>Argentina <span class="peso-time">Força: 90</span></li>
+                        <li>Portugal <span class="peso-time">Força: 87</span></li>
+                        <li>Bélgica <span class="peso-time">Força: 83</span></li>
+                        <li>EUA <span class="peso-time">Força: 78</span></li>
+                    </ul>
+                </div>
+
+                <!-- Grupo D -->
+                <div class="card-grupo">
+                    <h3>Grupo D</h3>
+                    <ul>
+                        <li>Espanha <span class="peso-time">Força: 89</span></li>
+                        <li>Holanda <span class="peso-time">Força: 86</span></li>
+                        <li>Croácia <span class="peso-time">Força: 83</span></li>
+                        <li>Senegal <span class="peso-time">Força: 78</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projeto de código aberto publicado sob a Licença MIT.</p>
+        <p>Desenvolvido de forma autoral para portfólio no <a href="#">GitHub</a>.</p>
+    </footer>
+
+</body>
+</html>
